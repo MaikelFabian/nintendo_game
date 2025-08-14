@@ -1,0 +1,30 @@
+.ver-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #8a464c;
+  color: #fff;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.imagen-grande {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 15px;
+  margin: 20px 0;
+}
+
+.btn-volver {
+  background-color: #60c68a;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 15px;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-volver:hover {
+  background-color: #4caf70;
+}

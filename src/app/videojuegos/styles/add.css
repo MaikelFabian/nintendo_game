@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #7e3c42;
+  color: #fff;
+}
+
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.form-card {
+  background-color: #915b5b;
+  padding: 30px;
+  border-radius: 25px;
+  width: 350px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.form-card h1 {
+  margin-bottom: 20px;
+}
+
+/* Imagen redonda */
+.preview-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.preview-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+}
+
+/* Campos del formulario */
+.form-styled label {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  background-color: #c49696;
+  padding: 8px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.form-styled span {
+  font-weight: bold;
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+}
+
+input,
+select {
+  border: none;
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 0.95rem;
+  background-color: #e0c4c4;
+  color: #4c4c4c;
+}
+
+input[type="file"] {
+  background-color: transparent;
+  padding: 4px;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.btn-primary {
+  background-color: #60c68a;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #4caf70;
+}
+
+.btn-secondary {
+  background-color: #b26c6c;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background-color: #9c5555;
+}
+
+/* Botones tabla */
+.table-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.table-buttons button {
+  padding: 5px 10px;
+  border-radius: 8px;
+}

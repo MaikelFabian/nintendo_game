@@ -1,0 +1,39 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id       Int    @id @default(autoincrement())
+  fullname String @db.VarChar(32)
+  email    String @unique @db.VarChar(32)
+  password String @db.VarChar(64)
+}
+
+model Platform {
+  id     Int     @id @default(autoincrement())
+  name   String  @db.VarChar(32)
+  games  Game[]
+}
+
+model Category {
+  id     Int     @id @default(autoincrement())
+  name   String  @db.VarChar(32)
+  games  Game[]
+}
+
+model Game {
+  id          Int      @id @default(autoincrement())
+  title       String   @db.VarChar(32)
+  cover       String   @db.VarChar(64)
+  year        Int      @db.Year
+  platform_id Int
+  category_id Int
+
+  platform    Platform @relation(fields: [platform_id], references: [id])
+  category    Category @relation(fields: [category_id], references: [id])
+}
